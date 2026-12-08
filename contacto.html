@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactar Márzio.">
+    <title>Márzio | Contacto</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="index.html">Portfólio <span>Márzio</span></a>
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="habilidades.html">Habilidades</a>
+            <a href="projetos.html">Projectos</a>
+            <a class="ativo" href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="container pagina">
+        <p class="etiqueta">VAMOS CONVERSAR</p>
+        <h1>Entre em <span>contacto</span></h1>
+        <p class="texto-largo">
+            Se quiseres trocar ideias, falar sobre tecnologia ou conhecer melhor
+            o meu trabalho, podes deixar uma mensagem através do formulário.
+        </p>
+
+        <div class="contacto-layout">
+            <section class="formulario-area">
+                <h2>Enviar uma mensagem</h2>
+                <form action="mailto:chagualamarzio843@gmail.com" method="post" enctype="text/plain">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="Nome" placeholder="O teu nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="Email" placeholder="nome@exemplo.com" required>
+
+                    <label for="assunto">Assunto</label>
+                    <input type="text" id="assunto" name="Assunto" placeholder="Assunto da mensagem" required>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="Mensagem" rows="5" placeholder="Escreve a tua mensagem..." required></textarea>
+
+                    <button class="botao principal" type="submit">Enviar mensagem</button>
+                </form>
+                <p class="aviso-form">O formulário abre a aplicação de e-mail do teu dispositivo.</p>
+            </section>
+
+            <aside class="info-contacto">
+                <h2>Outros contactos</h2>
+                <p><strong>E-mail:</strong><br>
+                    <a href="mailto:chagualamarzio843@gmail.com">chagualamarzio843@gmail.com</a>
+                </p>
+                <p><strong>Telefone / WhatsApp:</strong><br>
+                    <a href="tel:+258842093720">+258 84 209 3720</a>
+                </p>
+                <div class="redes">
+                    <strong>Redes sociais:</strong>
+                    <div class="icones-redes">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3V9zm6.1 0H13v1.6h.1A4 4 0 0 1 16.7 8c3.9 0 4.6 2.5 4.6 5.7V21h-3.8v-6.5c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H9.4V9z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <hr>
+                <h3>Horário de disponibilidade</h3>
+                <div class="tabela-responsiva">
+                    <table class="tabela-horario">
+                        <thead><tr><th>Dia</th><th>Horário</th><th>Disponibilidade</th></tr></thead>
+                        <tbody>
+                            <tr><td>Segunda</td><td>14h–17h</td><td>Disponível</td></tr>
+                            <tr><td>Quarta</td><td>14h–17h</td><td>Disponível</td></tr>
+                            <tr><td>Sexta</td><td>09h–12h</td><td>Disponível</td></tr>
+                            <tr><td>Sábado</td><td>09h–11h</td><td>Por combinar</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <span>© 2026 Márzio. Portfólio pessoal.</span>
+            <span>Feito com HTML e CSS.</span>
+        </div>
+    </footer>
+</body>
+</html>
